@@ -9,6 +9,7 @@ const FirstComponent = () => {
         <h1>React is fun</h1>
         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque voluptate ullam officiis libero consectetur? Totam, repudiandae amet, veniam dolor corporis ex voluptatum tempore reprehenderit quaerat iure quo quia ipsa? Quam.</p>
 {/* A list hobies */}
+     <h3>my hobies</h3>
 <ol>
   <li>SWIMMING</li>
   <li>Dancing</li>
